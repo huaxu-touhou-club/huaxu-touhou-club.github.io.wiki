@@ -1,0 +1,4 @@
+Welcome to the huaxu-touhou-club.github.io wiki!
+
+This wiki documents how contribution should be done.
+
